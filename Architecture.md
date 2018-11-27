@@ -1,0 +1,1 @@
+Nile is built on the microservices architecture. Every service has its own functionality but not its own database - some have but others share the same database -. 
